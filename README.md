@@ -1,19 +1,48 @@
 # Sweet Snaps Inc.
-**Making a difference, one moment at a time.**
-Sweet Snaps Inc. is a 501(c)(3) nonprofit organization dedicated to connecting volunteers with meaningful community service opportunities and supporting children, families, and local organizations throughout South Florida.
+**Official website for Sweet Snaps Inc., a 501(c)(3) nonprofit organization.**
 
-**Website:** [sweetsnaps.org](https://sweetsnaps.org/)
+**Live Website:** [sweetsnaps.org](https://sweetsnaps.org/)
 
-## Mission
-Sweet Snaps works with schools, hospitals, food pantries, senior living communities, and other nonprofit organizations to coordinate volunteer initiatives and address community needs.
+## Overview
+A responsive, single-page website designed and developed to showcase Sweet Snaps' mission, community partnerships, events, and organizational impact throughout South Florida.
+
+## Technologies
+- **HTML** — Semantic page structure, navigation, content sections, and accessibility attributes.
+- **CSS** — Custom styling, responsive layouts, typography, transitions, keyframe animations, and visual effects.
+- **JavaScript** — DOM manipulation, event handling, scroll interactions, animated statistics, and dynamic navigation.
+
+## Features & Implementation
+- **Responsive Design:** Custom layouts and media queries for desktop, tablet, and mobile screen sizes.
+- **Interactive Navigation:** Fixed navigation bar, scroll-based styling, active section highlighting, and mobile hamburger menu.
+- **Scroll Animations:** Intersection Observer API for triggering section reveal animations as elements enter the viewport.
+- **Animated Statistics:** JavaScript-driven numerical counters using `requestAnimationFrame` and easing functions.
+- **Interactive UI Effects:** Hover transitions, image zoom, 3D card tilt, magnetic button interactions, and cursor-following visual effects.
+- **Dynamic Scrolling:** Smooth scrolling behavior and a floating back-to-top button.
+- **Visual Asset Integration:** Custom branding, partner logos, and community event photography.
+
+## Website Sections
+- Organization mission and introduction
+- Community impact statistics
+- Community partners and affiliated organizations
+- Event photography gallery
+- Contact and social media links
 
 ## Community Impact
-- **President** of SweetSnaps
+- President of Sweet Snaps Inc.
 - Participated in **200+ community service events**.
 - Supported **3,000+ families**.
 - Coordinated **850+ volunteer service hours**.
-- Provided free photography services to community organizations and events.
-- Built partnerships with organizations throughout South Florida.
+- Provided free photography services and developed community partnerships throughout South Florida.
 
-## Website
-The website serves as the organization's digital presence, providing information about its mission, initiatives, community involvement, and opportunities to get involved.
+## Project Structure
+sweet-snaps/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── assets/
+│   ├── images/
+│   ├── logos/
+│   └── branding/
+└── README.md
