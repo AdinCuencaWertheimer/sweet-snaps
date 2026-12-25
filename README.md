@@ -11,7 +11,7 @@ Sweet Snaps works with schools, hospitals, food pantries, senior living communit
 - **President** of SweetSnaps
 - Participated in **300+ community service events**.
 - Supported **2,000+ families**.
-- Coordinated **450+ volunteer service hours**.
+- Coordinated **1000+ volunteer service hours**.
 - Provided free photography services to community organizations and events.
 - Built partnerships with organizations throughout South Florida.
 
