@@ -5,7 +5,6 @@ body {
   color: #222;
 }
 
-/* HEADER */
 header {
   position: sticky;
   top: 0;
@@ -30,14 +29,12 @@ h1, h2 {
   color: #e6c77a;
 }
 
-/* NAV */
 nav a {
   margin-left: 20px;
   text-decoration: none;
   color: #e6c77a;
 }
 
-/* HERO */
 .hero {
   text-align: center;
   padding: 120px 20px;
@@ -57,14 +54,12 @@ nav a {
   margin-top: 20px;
 }
 
-/* SECTIONS */
 section {
   padding: 80px 20px;
   max-width: 1000px;
   margin: auto;
 }
 
-/* GRID */
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -77,7 +72,6 @@ section {
   border-radius: 12px;
 }
 
-/* ANIMATION */
 .reveal {
   opacity: 0;
   transform: translateY(30px);
